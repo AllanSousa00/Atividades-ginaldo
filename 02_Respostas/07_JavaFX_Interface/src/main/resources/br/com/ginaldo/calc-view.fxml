@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="br.com.ginaldo.CalcController"
+      alignment="CENTER"
+      spacing="14"
+      styleClass="root-box">
+
+    <padding>
+        <Insets top="22" right="22" bottom="22" left="22"/>
+    </padding>
+
+    <Label text="Mini Calculadora" styleClass="titulo"/>
+
+    <HBox alignment="CENTER" spacing="10">
+        <TextField fx:id="num1" promptText="Primeiro numero" prefWidth="160"/>
+        <TextField fx:id="num2" promptText="Segundo numero" prefWidth="160"/>
+    </HBox>
+
+    <HBox alignment="CENTER" spacing="8">
+        <Button text="Somar" onAction="#somar"/>
+        <Button text="Subtrair" onAction="#subtrair"/>
+        <Button text="Multiplicar" onAction="#multiplicar"/>
+        <Button text="Dividir" onAction="#dividir"/>
+    </HBox>
+
+    <Label fx:id="resultado" text="Resultado: " styleClass="resultado"/>
+
+    <Button text="Limpar" onAction="#limpar" styleClass="botao-limpar"/>
+</VBox>
